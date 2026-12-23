@@ -53,6 +53,25 @@ The selected Logistic Regression model predicted:
 
 ## Project Outcome
 Developed an end-to-end supervised machine learning workflow for credit-risk classification, including preprocessing, model comparison, evaluation and prediction.
+## Model Evaluation Visualizations
+
+### 1. Confusion Matrix
+![Confusion Matrix](results/confusion_matrix.png)
+
+### 2. ROC Curve Comparison
+![ROC Curve](results/roc_curve.png)
+
+### 3. Model Accuracy Comparison
+![Model Accuracy](results/model_accuracy.png)
+
+## Key Findings
+
+- Logistic Regression achieved the highest accuracy of 78%.
+- Logistic Regression obtained the highest ROC-AUC score of 0.804.
+- Random Forest achieved 75.5% accuracy.
+- Decision Tree achieved 62% accuracy.
+
+Logistic Regression was selected as the best-performing model based on the evaluation results.
 
 ## Disclaimer
 This is an educational machine learning project using historical credit-risk labels. It is not intended for actual financial lending or credit approval decisions.
