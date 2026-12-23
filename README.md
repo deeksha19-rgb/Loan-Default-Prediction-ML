@@ -56,7 +56,8 @@ Developed an end-to-end supervised machine learning workflow for credit-risk cla
 ## Model Evaluation Visualizations
 
 ### 1. Confusion Matrix
-![Confusion Matrix](./results/confusion_matrix(1).png)
+
+![Confusion Matrix](./results/confusion_matrix%20(1).png)
 
 ### 2. ROC Curve Comparison
 ![ROC Curve](results/roc_curve.png)
